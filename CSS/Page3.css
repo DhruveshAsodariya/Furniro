@@ -1,0 +1,254 @@
+.header {
+    display: flex;
+    background-color: rgb(249, 249, 248);
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    position: relative;
+}
+
+.navbar>ul>li {
+    display: inline-block;
+    list-style: none;
+}
+
+
+.navbar>ul>li>a {
+    text-decoration: none;
+    color: black;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logo>img {
+    height: 80px;
+    width: 80px;
+    float: left;
+    align-items: center;
+}
+
+
+.hicon>img {
+    position: relative;
+    padding: 30px;
+    height: 22px;
+    width: 22px;
+    justify-content: space-around;
+}
+
+.logo>h2 {
+    position: absolute;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    left: 6%;
+}
+
+.hpic>.htext {
+    position: absolute;
+    text-align: center;
+    left: 40%;
+    top: 30%;
+}
+
+.hpic>.hphoto>img {
+    width: 100%;
+    opacity: 0.3;
+    height: 280px;
+
+}
+
+
+.hpic>.blogo img {
+    position: absolute;
+    height: 100px;
+    width: 90px;
+    left: 50%;
+    top: 20%;
+}
+
+.banner {
+    display: flex;
+
+
+}
+
+.text1>h2 {
+    width: 150px;
+    margin-left: 50px;
+    margin-top: 39px;
+}
+
+.banner>.text1>button {
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+    margin-left: 50px;
+}
+
+.pr {
+    margin-top: 60px;
+    margin-left: 30px;
+}
+
+.pr>h3 {
+    margin-left: 30px;
+}
+
+.pr>button {
+    border: none;
+    color: white;
+    background-color: #B88E2F;
+    padding: 10px 20px;
+    margin-left: 30px;
+}
+
+
+.products {
+    display: flex;
+}
+
+.card>img {
+    height: 200px;
+    width: 300px;
+    background-color: #f4e6d4;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+.price {
+    padding: 10px;
+    margin-left: 40px;
+    line-height: 4px;
+}
+
+.dmain{
+    column-gap: 50px;
+    margin-top: 60px;
+}
+
+.p1,.p2, .p3, .p4, .p5, .p6, .p7, .p8, .p9, .p10, .p11, .p12, .p13, .p14, .p15, .p16, .p17, .p18, .p19, .p20, .p21, .p22{
+    margin-left: 40px;
+    column-count: 4;
+    padding-top: 8px;
+    column-rule: 1px solid rgb(193, 193, 193);
+}
+
+
+.h1, .h2, .h3, .h4{
+    margin-left: 30px;
+    margin-top: 50px;
+}
+
+.fb> p> button{
+
+    position: relative;
+    border: none;
+    background-color: #B88E2F;
+    color: white;
+    padding: 15px 15px;
+    margin-left: 170px;
+    margin-top: 20px;
+    left: 17%;
+}
+
+
+
+
+.fbp {
+    display: flex;
+    background-color: #f4e6d4;
+    height: 150px;
+    line-height: 5px;
+    margin-top: 50px;
+
+}
+
+.a4 {
+    position: relative;
+    left: 47%;
+    top: 23%;
+}
+
+.a4>img {
+    position: absolute;
+    top: 7%;
+    left: -50%;
+}
+
+.a3 {
+    position: relative;
+    left: 35%;
+    top: 23%;
+
+}
+
+.a3>img {
+    position: absolute;
+    top: 7%;
+    left: -60%;
+}
+
+.a2 {
+    position: relative;
+    left: 22%;
+    top: 23%;
+
+}
+
+.a2>img {
+    position: absolute;
+    top: 7%;
+    left: -40%;
+}
+
+.a1 {
+    position: relative;
+    left: 10%;
+    top: 23%;
+
+}
+
+.a1>img {
+    position: absolute;
+    top: 6%;
+    left: -35%;
+}
+
+.footer {
+    margin-top: 40px;
+    height: 270px;
+    justify-content: space-around;
+    align-items: start;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+}
+
+.footer>div>a {
+    text-decoration: none;
+    color: black;
+    line-height: 40px;
+    font-weight: 600;
+}
+
+.footer>.h>p {
+    line-height: 20px;
+}
+
+.footer>.sub>input[type="text"] {
+    text-decoration: underline 1px solid black;
+    border: none;
+}
+
+.footer>.sub>button {
+    border: none;
+    margin-top: 15px;
+    ;
+    text-decoration: underline 1px solid black;
+}
+
+.cp>p {
+    margin-top: none;
+    padding-left: 150px;
+}

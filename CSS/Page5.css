@@ -1,0 +1,224 @@
+.header {
+    display: flex;
+    background-color: rgb(249, 249, 248);
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    position: relative;
+}
+
+.navbar>ul>li {
+    display: inline-block;
+    list-style: none;
+}
+
+
+.navbar>ul>li>a {
+    text-decoration: none;
+    color: black;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logo>img {
+    height: 80px;
+    width: 80px;
+    float: left;
+    align-items: center;
+}
+
+
+.hicon>img {
+    position: relative;
+    padding: 30px;
+    height: 22px;
+    width: 22px;
+    justify-content: space-around;
+}
+
+.logo>h2 {
+    position: absolute;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    left: 6%;
+}
+
+.hpic>.htext {
+    position: absolute;
+    text-align: center;
+    left: 48%;
+    top: 30%;
+}
+
+.hpic>.hphoto>img {
+    width: 100%;
+    opacity: 0.3;
+    height: 280px;
+
+}
+
+
+.hpic>.blogo img {
+    position: absolute;
+    height: 100px;
+    width: 90px;
+    left: 50%;
+    top: 20%;
+}
+
+
+
+.ht{
+    margin-left: 130px;
+}
+
+.ht> input[type="text"], input[type="email"]{
+    width: 400px;
+    height: 50px;
+    border-radius: 6px;
+    border: 1px solid rgb(173, 170, 170);
+}
+
+
+
+
+
+.banner {
+    position: absolute;
+    justify-content: space-between;
+    line-height: 30px;
+    width: 400px;
+    height: 300px;
+    left: 60%;
+    top: 68%;
+}
+
+.right{
+    position: absolute;
+    left: 60%;
+    top: 1%;
+    text-align: right;
+}
+
+.right>h3{
+    color: rgb(148, 114, 3);
+}
+
+.left> p> span{
+    color: rgba(146, 144, 144, 0.993);
+}
+
+.para2{
+    color: rgb(129, 129, 129);
+}
+
+.b, .cod{
+    color: rgb(129, 129, 129);
+}
+
+.t1> button{
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 10px 40px;
+    margin-left: 30%;
+}
+
+
+
+.fbp {
+    display: flex;
+    background-color: #f4e6d4;
+    height: 150px;
+    line-height: 5px;
+    margin-top: 100px;
+
+}
+
+.a4 {
+    position: relative;
+    left: 47%;
+    top: 23%;
+}
+
+.a4>img {
+    position: absolute;
+    top: 7%;
+    left: -50%;
+}
+
+.a3 {
+    position: relative;
+    left: 35%;
+    top: 23%;
+
+}
+
+.a3>img {
+    position: absolute;
+    top: 7%;
+    left: -60%;
+}
+
+.a2 {
+    position: relative;
+    left: 22%;
+    top: 23%;
+
+}
+
+.a2>img {
+    position: absolute;
+    top: 7%;
+    left: -40%;
+}
+
+.a1 {
+    position: relative;
+    left: 10%;
+    top: 23%;
+
+}
+
+.a1>img {
+    position: absolute;
+    top: 6%;
+    left: -35%;
+}
+
+.footer {
+    margin-top: 40px;
+    height: 270px;
+    justify-content: space-around;
+    align-items: start;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+}
+
+.footer>div>a {
+    text-decoration: none;
+    color: black;
+    line-height: 40px;
+    font-weight: 600;
+}
+
+.footer>.h>p {
+    line-height: 20px;
+}
+
+.footer>.sub>input[type="text"] {
+    text-decoration: underline 1px solid black;
+    border: none;
+}
+
+.footer>.sub>button {
+    border: none;
+    margin-top: 15px;
+    ;
+    text-decoration: underline 1px solid black;
+}
+
+.cp>p {
+    margin-top: none;
+    padding-left: 150px;
+}
